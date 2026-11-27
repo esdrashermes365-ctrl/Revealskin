@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RevealSkin</title>
+<meta name="description" content="RevealSkin propose des soins du visage et du corps pour hommes et femmes. Composition affichée, routines simples.">
+
+<meta name="theme-color" content="#153D32">
+<meta property="og:site_name" content="RevealSkin">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="RevealSkin | Soins du visage et du corps pour hommes et femmes">
+<meta property="og:description" content="RevealSkin propose des soins du visage et du corps pour hommes et femmes. Composition affichée, routines simples.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-nav="accueil" data-page="home">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-copy">
+    <p class="eyebrow">Soins pour hommes et femmes</p>
+    <h1 id="hero-title">Révélez le meilleur de votre <em>peau.</em></h1>
+    <p class="lede">Des soins du visage et du corps pensés pour toutes les peaux. Une routine courte, une composition affichée sur chaque fiche.</p>
+    <div class="actions"><a class="btn btn-primary" href="#categories">Découvrir nos soins</a><a class="link-arrow" href="boutique.html">Explorer la boutique</a></div>
+    <p class="note hand" aria-hidden="true">pour elle,<br>pour lui<svg viewBox="0 0 90 60"><path d="M6 8c30-4 62 6 68 38"/><path d="M62 38l12 9 6-14"/></svg></p>
+  </div>
+  <div class="carousel" id="hero-carousel" role="group" aria-label="Sélection de soins RevealSkin, défilement automatique"></div>
+  <div class="container carousel-ctrl"><button type="button" id="carousel-toggle" aria-pressed="false">Mettre le défilement en pause</button></div>
+</section>
+
+<section class="section container" aria-labelledby="marque">
+  <div class="brand-split">
+    <div class="reveal">
+      <p class="eyebrow">La marque</p>
+      <h2 class="h2" id="marque">Un soin simple, pour la peau de chacun.</h2>
+      <p class="lede">RevealSkin réunit des soins du visage et du corps sans séparer les publics. Chaque produit répond à un geste précis, et chaque fiche dit ce qu’il contient.</p>
+      <p style="margin-top:24px"><a class="link-arrow" href="notre-histoire.html">Lire notre histoire</a></p>
+    </div>
+    <figure class="brand-photo reveal"><span class="ph tone-b"><img src="assets/img/lifestyle.webp" alt="Un homme applique quelques gouttes de sérum sur la joue avec un compte-gouttes" width="736" height="920" loading="lazy" decoding="async"></span></figure>
+  </div>
+</section>
+
+<section class="section container" aria-labelledby="populaires">
+  <div class="sec-head reveal"><h2 class="h2" id="populaires">Les plus demandés</h2><a class="link-arrow" href="boutique.html">Tout voir</a></div>
+  <div class="rail" id="popular-rail"></div>
+</section>
+
+<section class="section container" id="categories" aria-labelledby="cats">
+  <div class="sec-head reveal"><h2 class="h2" id="cats">Choisir un soin</h2></div>
+  <ul class="cat-list" id="category-list"></ul>
+</section>
+
+<section class="editorial" aria-labelledby="routines-t">
+  <div class="container">
+    <div class="sec-head reveal"><h2 class="h2" id="routines-t">Deux routines pour commencer</h2></div>
+    <div class="edit-grid" id="routines"></div>
+    <div class="commit" aria-labelledby="eng">
+      <div><p class="eyebrow" id="eng">Nos engagements</p></div>
+      <div id="commit-list"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/favorites.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/carousel.js" defer></script>
+
+</body>
+</html>

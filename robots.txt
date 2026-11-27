@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /panier.html
+Disallow: /commande.html
+Disallow: /confirmation.html
+Disallow: /favoris.html
+
+Sitemap: https://revealskin.example/sitemap.xml

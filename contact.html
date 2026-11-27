@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | RevealSkin</title>
+<meta name="description" content="Contactez RevealSkin pour une question sur un produit ou une commande.">
+
+<meta name="theme-color" content="#153D32">
+<meta property="og:site_name" content="RevealSkin">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact | RevealSkin">
+<meta property="og:description" content="Contactez RevealSkin pour une question sur un produit ou une commande.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-nav="" data-page="">
+<div id="site-header"></div>
+<main id="main">
+<div class="container page-head"><p class="eyebrow">Contact</p><h1 class="h2">Nous écrire</h1><p class="lede">Une question sur un soin ou une commande ? Écrivez-nous.</p></div>
+<div class="container contact-grid">
+  <form id="contact-form" novalidate>
+    <div class="field"><label for="name">Nom</label><input id="name" name="name" type="text" autocomplete="name" aria-describedby="err-c-name"><p class="err" id="err-c-name" role="alert"></p></div>
+    <div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" inputmode="email" autocomplete="email" aria-describedby="err-c-email"><p class="err" id="err-c-email" role="alert"></p></div>
+    <div class="field"><label for="message">Message</label><textarea id="message" name="message" maxlength="4000" aria-describedby="err-c-message"></textarea><p class="err" id="err-c-message" role="alert"></p></div>
+    <button class="btn btn-primary" type="submit">Envoyer</button>
+    <p class="form-msg" id="contact-msg" role="status" aria-live="polite"></p>
+  </form>
+  <div class="prose"><h2 style="margin-top:0">Coordonnées</h2></div>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/favorites.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/forms.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commande | RevealSkin</title>
+<meta name="description" content="Finalisez votre commande RevealSkin.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#153D32">
+<meta property="og:site_name" content="RevealSkin">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Commande | RevealSkin">
+<meta property="og:description" content="Finalisez votre commande RevealSkin.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-nav="" data-page="checkout">
+<div id="site-header"></div>
+<main id="main">
+<div class="container page-head"><p class="eyebrow">Commande</p><h1 class="h2">Finaliser ma commande</h1></div>
+<div class="container" id="checkout-wrap">
+  <ol class="stepper" aria-label="Étapes de la commande"><li>Récapitulatif</li><li>Coordonnées</li><li>Livraison</li><li>Paiement</li></ol>
+  <div class="checkout-grid">
+    <form id="checkout-form" novalidate>
+      <section data-step="1"><h2>Récapitulatif</h2><div id="co-items"></div>
+        <div class="step-actions"><button class="btn btn-primary" type="button" data-next>Continuer</button></div></section>
+      <section data-step="2" hidden><h2>Coordonnées</h2>
+        <div class="row2"><div class="field"><label for="prenom">Prénom</label><input id="prenom" name="prenom" type="text" autocomplete="given-name"  aria-describedby="err-prenom"><p class="err" id="err-prenom" role="alert"></p></div><div class="field"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="family-name"  aria-describedby="err-nom"><p class="err" id="err-nom" role="alert"></p></div></div>
+        <div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="err-email"><p class="err" id="err-email" role="alert"></p></div>
+        <div class="field"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="err-tel"><p class="err" id="err-tel" role="alert"></p></div>
+        <div class="field"><label for="adresse">Adresse de livraison</label><input id="adresse" name="adresse" type="text" autocomplete="street-address"  aria-describedby="err-adresse"><p class="err" id="err-adresse" role="alert"></p></div>
+        <div class="field"><label for="complement">Complément d’adresse (facultatif)</label><input id="complement" name="complement" type="text" autocomplete="address-line2"></div>
+        <div class="row2"><div class="field"><label for="ville">Ville</label><input id="ville" name="ville" type="text" autocomplete="address-level2"  aria-describedby="err-ville"><p class="err" id="err-ville" role="alert"></p></div><div class="field"><label for="cp">Code postal (facultatif)</label><input id="cp" name="cp" type="text" inputmode="numeric" autocomplete="postal-code"></div></div>
+        <div class="field"><label for="pays">Pays</label><input id="pays" name="pays" type="text" autocomplete="country-name"  aria-describedby="err-pays"><p class="err" id="err-pays" role="alert"></p></div>
+        <div class="step-actions"><button class="btn btn-ghost" type="button" data-prev>Retour</button><button class="btn btn-primary" type="button" data-next>Continuer</button></div></section>
+      <section data-step="3" hidden><h2>Livraison</h2><div id="co-modes"></div>
+        <div class="step-actions"><button class="btn btn-ghost" type="button" data-prev>Retour</button><button class="btn btn-primary" type="button" data-next>Continuer</button></div></section>
+      <section data-step="4" hidden><h2>Paiement</h2>
+        <p class="notice">Le paiement se fait à la livraison. Aucune donnée de carte n’est demandée.</p>
+        <label class="mode"><input type="radio" name="pay" value="livraison" checked><span><strong>Paiement à la livraison</strong><span class="muted">Réglez votre commande à la réception</span></span><span></span></label>
+        <p class="err" id="co-error" role="alert"></p>
+        <div class="step-actions"><button class="btn btn-ghost" type="button" data-prev>Retour</button><button class="btn btn-primary" type="submit">Confirmer la commande</button></div></section>
+    </form>
+    <aside class="summary" id="co-summary" aria-label="Total de la commande"></aside>
+  </div>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/navigation.js" defer></script>
+<script src="js/favorites.js" defer></script>
+<script src="js/cart.js" defer></script>
+<script src="js/products.js" defer></script>
+<script src="js/checkout.js" defer></script>
+</body>
+</html>
