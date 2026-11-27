@@ -3,7 +3,7 @@ window.RS = window.RS || {};
 
 RS.CONFIG = {
   brand: 'RevealSkin',
-  siteUrl: 'https://revealskin.example', // à remplacer par le vrai domaine
+  siteUrl: 'https://revealskin.vercel.app',
   currency: 'F CFA',                // monnaie à confirmer
   images: ['gel-nettoyant-doux', 'huile-nettoyante', 'creme-hydratante-legere', 'serum-vitamine-c', 'serum-acide-hyaluronique', 'masque-argile', 'fluide-solaire-spf50', 'baume-corps-nourrissant', 'lait-corps-leger', 'gommage-corps', 'gel-rasage-homme', 'baume-apres-rasage'], // produits ayant assets/img/products/<id>-1.webp (une photo par produit)
   shipping: { flat: 2000, freeFrom: 30000 }, // à ajuster

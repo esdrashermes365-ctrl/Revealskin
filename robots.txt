@@ -5,4 +5,4 @@ Disallow: /commande.html
 Disallow: /confirmation.html
 Disallow: /favoris.html
 
-Sitemap: https://revealskin.example/sitemap.xml
+Sitemap: https://revealskin.vercel.app/sitemap.xml
